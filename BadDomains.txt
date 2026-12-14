@@ -57,3 +57,12 @@ nsdps.cc
 rcmsf100.net
 acronis.com
 *.yourbestnetwork.net
+38.33.137.165:30858/Wmdrb
+2.57.122.129:9099/inst745.hta
+2.57.122.129:8080/m.hta
+2.57.122.129:8080/p987142.hta
+149.104.111.71/*
+149.104.111.81/*
+imagefiles-backup.oss-ap-southeast.aliyuncs.com
+888317.xyz
+gulf.moneroocean.stream
